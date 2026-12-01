@@ -8,6 +8,10 @@ extension StringOps on String {
   String remove(Pattern pattern) => replaceAll(pattern, "");
 }
 
+extension IntOps on Iterable<int> {
+  int get prod => reduce((a, b) => a * b);
+}
+
 // COUNTER
 
 extension type Counter<T>._(Map<T, int> map) {
