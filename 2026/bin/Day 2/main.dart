@@ -3,7 +3,7 @@ import 'dart:io';
 import 'package:collection/collection.dart';
 
 void main() {
-  final program = File('./bin/Day 2/input.txt')
+  final program = File('./input.txt')
       .readAsStringSync()
       .split("")
       .toList();

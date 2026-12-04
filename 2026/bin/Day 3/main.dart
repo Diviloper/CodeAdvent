@@ -1,7 +1,7 @@
 import 'dart:io';
 
 void main() {
-  final program = File('./bin/Day 3/input.txt')
+  final program = File('./input.txt')
       .readAsLinesSync()
       .map((e) => e.split("").map((e) => e == "#").toList())
       .toList();

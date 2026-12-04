@@ -3,7 +3,7 @@ import 'dart:io';
 import '../common.dart';
 
 void main() {
-  final input = File('./bin/Day 1/input.txt').readAsLinesSync().map(int.parse).toList();
+  final input = File('./input.txt').readAsLinesSync().map(int.parse).toList();
 
   first(input);
   second(input);
